@@ -1,4 +1,4 @@
-# ContAInment THM Write-up 2026
+# [ContAInment THM Write-up 2026](https://tryhackme.com/room/containment)
 <br>
 
 This is the first challenge on THM's new AI path. It's built to demonstrate how utilizing AI as a tool can help speed up an investigation.
